@@ -1,4 +1,4 @@
-### Guia do Usuário:
+#### Guia do Usuário:
 
 * Home
 * Funcionalidades
