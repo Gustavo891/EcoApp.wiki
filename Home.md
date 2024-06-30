@@ -7,5 +7,5 @@ A **EcoSocial** é uma rede social com quizzes temáticos sobre a Natureza, onde
   * [Login](https://github.com/Gustavo891/EcoApp/wiki/login)
   * [Feed](https://github.com/Gustavo891/EcoApp/wiki/feed)
   * [Quiz](https://github.com/Gustavo891/EcoApp/wiki/quiz)
-  * Medalhas
-  * Perfil
+  * [Medalhas](https://github.com/Gustavo891/EcoApp/wiki/Medalhas)
+  * [Perfil](https://github.com/Gustavo891/EcoApp/wiki/Perfil)
