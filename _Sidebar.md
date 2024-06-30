@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/Gustavo891/EcoApp/wiki/Home)
 <br/>
+
 * Funcionalidades
   * [Registro](https://github.com/Gustavo891/EcoApp/wiki/Registre%E2%80%90se)
   * [Login](https://github.com/Gustavo891/EcoApp/wiki/login)
