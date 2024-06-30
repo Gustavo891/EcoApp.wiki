@@ -2,7 +2,7 @@
 
 * Home
 * Funcionalidades
-  * Registro
+  * [Registro](https://github.com/Gustavo891/EcoApp/wiki/Registre%E2%80%90se)
   * Login
   * Feed
   * Quiz
