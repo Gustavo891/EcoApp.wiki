@@ -1,3 +1,5 @@
+### Guia do Usuário:
+
 * Home
 * Funcionalidades
   * Registro
