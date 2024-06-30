@@ -3,9 +3,9 @@
 * Home
 * Funcionalidades
   * [Registro](https://github.com/Gustavo891/EcoApp/wiki/Registre%E2%80%90se)
-  * Login
-  * Feed
-  * Quiz
+  * [Login](https://github.com/Gustavo891/EcoApp/wiki/login)
+  * [Feed](https://github.com/Gustavo891/EcoApp/wiki/feed)
+  * [Quiz](https://github.com/Gustavo891/EcoApp/wiki/quiz)
   * Medalhas
   * Perfil
 <br/>
